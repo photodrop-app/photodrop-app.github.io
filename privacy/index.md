@@ -34,4 +34,4 @@ We may update this Privacy Policy from time to time. Changes take effect when po
 
 ## Contact
 
-If you have questions about this Privacy Policy, contact us at: **photodrop-app@mail.ru**
+If you have questions about this Privacy Policy, contact us at: [photodrop-app@mail.ru](mailto:photodrop-app@mail.ru)
